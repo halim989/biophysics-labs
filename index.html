@@ -24833,7 +24833,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('newStudyOverlay
         <ol class="mrs-steps">
           <li>Measure the Photodiode length (<b>10 cm</b>), place the lamp at <b>15 cm</b> from its face ⇒ total distance <b>d = 25 cm</b>, and record θ.<span class="mrs-ar">قيس طول الفوتودايود (10 سم) وحط اللمبة على 15 سم فيكون d = 25 سم وعيّن التيار.</span></li>
           <li>Decrease distance by <b>2 cm</b> each time (<b>25, 23, 21, 19, 17 cm</b>) and record θ.<span class="mrs-ar">قلّل المسافة 2 سم كل مرة وسجّل القراءات.</span></li>
-          <li>Calculate <b>ln θ</b> and <b>ln d</b>, plot in the <b>4th Quadrant</b>, and verify <b>Slope = −2</b> from <b>ln θ = −2 ln d + ln k</b>.<span class="mrs-ar">احسب ln θ و ln d وارسم في الربع الرابع وتأكد إن الـ Slope = −2.</span></li>
+          <li>Calculate <b>ln θ</b> and <b>ln d</b>, plot in the <b>3rd Quadrant</b>, and verify <b>Slope = −2</b> from <b>ln θ = −2 ln d + ln k</b>.<span class="mrs-ar">احسب ln θ و ln d وارسم في الربع الثالث وتأكد إن الـ Slope = −2.</span></li>
         </ol>
         <div style="margin-top:12px;">
           <button type="button" class="phys-study-launch" id="physStudyGoPhotodiode" style="width:100%;justify-content:center;">⚡ Open Photodiode Simulation →</button>
@@ -24858,13 +24858,13 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('newStudyOverlay
       <div class="mrs-def">
         <h4 style="color:#fbbf24;">Part 2 Reference Table (ln θ = −2 ln d + ln k)</h4>
         <table class="mrs-tbl">
-          <thead><tr><th>θ (mA)</th><th>ln θ</th><th>d (cm)</th><th>ln d</th></tr></thead>
+          <thead><tr><th>θ (mA)</th><th>ln θ (A)</th><th>d (cm)</th><th>ln d (m)</th></tr></thead>
           <tbody>
-            <tr class="is-hi"><td>2.80</td><td>-5.88</td><td>25</td><td>3.22</td></tr>
-            <tr class="is-hi"><td>3.31</td><td>-5.71</td><td>23</td><td>3.14</td></tr>
-            <tr class="is-hi"><td>3.97</td><td>-5.53</td><td>21</td><td>3.04</td></tr>
-            <tr class="is-hi"><td>4.85</td><td>-5.33</td><td>19</td><td>2.94</td></tr>
-            <tr class="is-hi"><td>6.06</td><td>-5.11</td><td>17</td><td>2.83</td></tr>
+            <tr class="is-hi"><td>2.80</td><td>-5.88</td><td>25</td><td>−1.39</td></tr>
+            <tr class="is-hi"><td>3.31</td><td>-5.71</td><td>23</td><td>−1.47</td></tr>
+            <tr class="is-hi"><td>3.97</td><td>-5.53</td><td>21</td><td>−1.56</td></tr>
+            <tr class="is-hi"><td>4.85</td><td>-5.33</td><td>19</td><td>−1.66</td></tr>
+            <tr class="is-hi"><td>6.06</td><td>-5.11</td><td>17</td><td>−1.77</td></tr>
           </tbody>
         </table>
       </div>
@@ -25362,7 +25362,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('newStudyOverlay
         <!-- Part 2 Table -->
         <div class="mr-tbl-box" id="pdP2TblWrap" hidden>
           <table class="mr-tbl">
-            <thead><tr><th>θ (mA)</th><th>ln θ</th><th>d (cm)</th><th>ln d</th></tr></thead>
+            <thead><tr><th>θ (mA)</th><th>ln θ (A)</th><th>d (cm)</th><th>ln d (m)</th></tr></thead>
             <tbody id="pdT2Body"><tr><td colspan="4" style="color:#94a3b8;font-family:inherit;">حط اللمبة على مسافة 15 سم (d = 25 سم) وقلّل 2 سم كل مرة (25 → 17 سم)</td></tr></tbody>
           </table>
         </div>
@@ -43780,24 +43780,24 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
     physPhotodiodeView: {
       gender: 'male',
       sub: 'Photodiode · Lab TA',
-      coach: '<b>خطوات Photodiode:</b><br>• <b>Part 1:</b> شغّل Lamp 1 بس وسجّل (I=1)، بعدين اطفيها وحرّك Lamp 2 لحد نفس القراءة وشغّل الاتنين وسجّل (I=2)، وكرر لـ 5 لمبات.<br>• <b>Part 2:</b> طول الفوتودايود 10 سم + 15 سم = <b>25 سم</b>، قلّل 2 سم كل مرة (25 → 17 سم) وارسم <b>ln θ</b> ضد <b>ln d</b> في الربع الرابع ← <b>Slope = −2</b>.',
+      coach: '<b>خطوات Photodiode:</b><br>• <b>Part 1:</b> شغّل Lamp 1 بس وسجّل (I=1)، بعدين اطفيها وحرّك Lamp 2 لحد نفس القراءة وشغّل الاتنين وسجّل (I=2)، وكرر لـ 5 لمبات.<br>• <b>Part 2:</b> طول الفوتودايود 10 سم + 15 سم = <b>25 سم</b>، قلّل 2 سم كل مرة (25 → 17 سم) وارسم <b>ln θ</b> ضد <b>ln d</b> في الربع الثالث ← <b>Slope = −2</b>.',
       spotSel: '#pdBenchSvg',
       calcPrompt: 'اكتب <b>المسافة d (cm)</b> و <b>θ (mA)</b> وناتج <b>ln θ</b> (بعد التحويل لـ A بضرب ×10⁻³):',
       calcPh: ['d (cm)', 'θ (mA)', 'Your ln θ'],
       calcFn: function(d, th, ans){
         var ex = Math.log(th * 1e-3);
-        if (Math.abs(ans - ex) <= 0.08) return { ok: true, msg: '✓ ممتاز! ln θ = ' + ex.toFixed(2) + ' (و ln d = ' + Math.log(d).toFixed(2) + ')' };
+        if (Math.abs(ans - ex) <= 0.08) return { ok: true, msg: '✓ ممتاز! ln θ = ' + ex.toFixed(2) + ' (و ln d = ' + Math.log(d * 1e-2).toFixed(2) + ')' };
         return { ok: false, msg: '✗ متنساش تحوّل θ من mA إلى A (×10⁻³): ln(' + th + '×10⁻³) = <b>' + ex.toFixed(2) + '</b>' };
       },
       cheat: [
         '<b>Part 1 (Linearity):</b> جراف θ (mA) ضد Intensity (1 → 5) ← خط مستقيم من الأصل',
         '<b>Part 2 (Inverse-Square Law):</b> d = 10 cm (طول الفوتودايود) + مسافة اللمبة (25 → 17 cm)',
         '<b>المعادلة:</b> θ = k / d² ⇒ <b>ln θ = −2 ln d + ln k</b>',
-        '<b>الجراف والميل:</b> في الربع الرابع (ln θ سالب و ln d موجب) والميل النظري = <b>−2</b>'
+        '<b>الجراف والميل:</b> في الربع الثالث (ln θ سالب و ln d سالب بعد التحويل للمتر) والميل النظري = <b>−2</b>'
       ],
       viva: [
         { q: 'ليه أول مسافة في Part 2 بتساوي 25 سم مع إننا حاطين اللمبة على 15 سم؟', opts: ['لأننا بنجمع طول جسم الفوتودايود (10 سم) + مسافة اللمبة (15 سم)', 'لأن المسطرة بتبدأ من 10', 'لأن قطر اللمبة 10 سم'], ans: 0, exp: 'المسافة الكلية d من اللمبة لحد حساس الفوتودايود الداخلي = 10 + 15 = 25 سم.' },
-        { q: 'الميل النظري (Slope) لجراف ln θ ضد ln d في الربع الرابع يساوي كام؟', opts: ['−2', '+4', '+1'], ans: 0, exp: 'من قانون التربيع العكسي θ = k / d² ⇒ ln θ = −2 ln d + ln k فالميل = −2.' },
+        { q: 'الميل النظري (Slope) لجراف ln θ ضد ln d في الربع الثالث يساوي كام؟', opts: ['−2', '+4', '+1'], ans: 0, exp: 'من قانون التربيع العكسي θ = k / d² ⇒ ln θ = −2 ln d + ln k فالميل = −2.' },
         { q: 'في Part 1، ليه بنطفي اللمبة الأولى ونحرّك التانية لحد ما تدي نفس التيار؟', opts: ['عشان نضمن إن اللمبتين بيدوا نفس شدة الإضاءة بالظبط قبل ما نجمعهم', 'عشان اللمبة الأولى تبرد', 'عشان نقلل المقاومة'], ans: 0, exp: 'الطريقة دي بتخلينا نضاعف الشدة بدقة (1، 2، 3، 4، 5 أضعاف) بدون جهاز قياس شدة ضوء.' }
       ]
     },
@@ -44302,7 +44302,7 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
       d: d,
       th: th,
       lnTh: Number(Math.log(th * 1e-3).toFixed(3)),
-      lnD: Number(Math.log(d).toFixed(3))
+      lnD: Number(Math.log(d * 1e-2).toFixed(3))
     };
   });
 
@@ -44415,7 +44415,7 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
         $('pdDistLbl').setAttribute('x', midB.toFixed(1));
         $('pdDistLbl').innerHTML = 'd<tspan dy="2.5" font-size="8">lamp</tspan><tspan dy="-2.5">=' + dLamp + ' ⇒ d=' + st.p2D + ' cm</tspan>';
       }
-      var lnTh = Math.log(th * 1e-3), lnD = Math.log(st.p2D);
+      var lnTh = Math.log(th * 1e-3), lnD = Math.log(st.p2D * 1e-2);
       if ($('pdReadTheta')) $('pdReadTheta').textContent = th.toFixed(2);
       if ($('pdStat2Lbl')) $('pdStat2Lbl').innerHTML = 'd<sub>lamp</sub> (cm)';
       if ($('pdReadStat2')) $('pdReadStat2').textContent = dLamp + ' cm';
@@ -44480,8 +44480,8 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
       if (sb) sb.textContent = 'Part 2 · ' + n2 + ' / 5';
       var alreadyD = st.p2Recs.some(function(r){ return r.d === st.p2D; });
       if (n2 >= 5) {
-        btn.disabled = true; btn.textContent = '✓ اكتملت الـ 5 قراءات في Part 2! ارسم جراف الربع الرابع تحت';
-        if (g) g.innerHTML = '<b>🎉 Part 2 الجدول مكتمل!</b> انزل تحت حط الـ 5 نقط في <b>الربع الرابع (ln θ vs ln d)</b> وارسم الخط المستقيم بميل قريب من <b>−2.00</b> عشان يمتد ليقطع محور Y عند <b>ln k</b>.';
+        btn.disabled = true; btn.textContent = '✓ اكتملت الـ 5 قراءات في Part 2! ارسم جراف الربع الثالث تحت';
+        if (g) g.innerHTML = '<b>🎉 Part 2 الجدول مكتمل!</b> انزل تحت حط الـ 5 نقط في <b>الربع الثالث (ln θ vs ln d)</b> وارسم الخط المستقيم بميل قريب من <b>−2.00</b> عشان يمتد ليقطع محور Y عند <b>ln k</b>.';
       } else {
         btn.disabled = alreadyD;
         btn.textContent = alreadyD
@@ -44510,7 +44510,7 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
   }
 
   // Part 2 Graph Coordinate Constants (x=0 at ox2=58, y=0 at oy2=100, sx2=118 px/unit, sy2=58 px/unit -> shows y from +1.2 down to -7.2 so Y-intercept ln k = +0.56 is crystal clear!)
-  var G2_OX = 58, G2_OY = 100, G2_SX = 118, G2_SY = 58;
+  var G2_OX = 508, G2_OY = 52, G2_SX = 230, G2_SY = 46;
   function p2ToPx(lnD, lnTh){ return { x: G2_OX + lnD * G2_SX, y: G2_OY - lnTh * G2_SY }; }
   function pxToP2(px, py){ return { x: (px - G2_OX) / G2_SX, y: (G2_OY - py) / G2_SY }; }
 
@@ -44569,42 +44569,50 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
         if ($('pdGResult')) { $('pdGResult').style.display = 'block'; $('pdGResult').innerHTML = '<b>✓ Linearity Verified!</b> Best-Fit Straight Line through origin (0, 0) — <b>θ ∝ Intensity</b> (Slope = ' + m.toFixed(2) + ' mA / lamp).'; }
       }
     } else {
-      // Part 2 Quadrant IV Grid (with top room above y=0 so Y-intercept ln k at x=0 is 100% visible!)
-      for (var x2 = G2_OX; x2 <= W - 14; x2 += 23.6) {
-        var m2 = Math.abs((x2 - G2_OX) % G2_SX) < 1;
-        s += '<line x1="'+x2.toFixed(1)+'" y1="24" x2="'+x2.toFixed(1)+'" y2="'+(H-18)+'" stroke="'+(m2?'#caa977':'#e6d3b1')+'" stroke-width="'+(m2?'1':'0.5')+'"/>';
+      // Part 2 Quadrant III Grid: Origin (0,0) at TOP-RIGHT; -X (ln d in m, negative) LEFT; -Y (ln θ in A, negative) DOWN!
+      for (var gx = 0; gx <= 20; gx++) {
+        var x2 = G2_OX - gx * (G2_SX / 10);
+        if (x2 < 34) break;
+        var m2 = (gx % 2 === 0);
+        s += '<line x1="'+x2.toFixed(1)+'" y1="'+G2_OY+'" x2="'+x2.toFixed(1)+'" y2="'+(H-18)+'" stroke="'+(m2?'#caa977':'#e6d3b1')+'" stroke-width="'+(m2?'1':'0.5')+'"/>';
       }
-      for (var gy = -1; gy <= 7; gy += 0.25) {
-        var pyG = G2_OY + gy * G2_SY;
-        if (pyG < 24 || pyG > H - 18) continue;
-        var m2Y = Math.abs(gy - Math.round(gy)) < 0.01;
-        s += '<line x1="'+G2_OX+'" y1="'+pyG.toFixed(1)+'" x2="'+(W-14)+'" y2="'+pyG.toFixed(1)+'" stroke="'+(m2Y?'#caa977':'#e6d3b1')+'" stroke-width="'+(m2Y?'1':'0.5')+'"/>';
+      for (var gy = 0; gy <= 40; gy++) {
+        var pyG = G2_OY + gy * (G2_SY / 4);
+        if (pyG > H - 18) break;
+        var m2Y = (gy % 4 === 0);
+        s += '<line x1="36" y1="'+pyG.toFixed(1)+'" x2="'+G2_OX+'" y2="'+pyG.toFixed(1)+'" stroke="'+(m2Y?'#caa977':'#e6d3b1')+'" stroke-width="'+(m2Y?'1':'0.5')+'"/>';
       }
-      // Horizontal axis (y = 0, ln d) & Vertical axis (x = 0, ln θ)
-      s += '<line x1="'+G2_OX+'" y1="'+G2_OY+'" x2="'+(W-14)+'" y2="'+G2_OY+'" stroke="#1e293b" stroke-width="2.1"/>';
-      s += '<line x1="'+G2_OX+'" y1="22" x2="'+G2_OX+'" y2="'+(H-16)+'" stroke="#1e293b" stroke-width="2.1"/>';
-      s += '<text x="'+(W-18)+'" y="'+(G2_OY-8)+'" text-anchor="end" font-family="Segoe UI,Arial" font-size="13" font-weight="900" fill="#0f172a">ln d</text>';
-      s += '<text x="'+(G2_OX+8)+'" y="'+(H-20)+'" font-family="Segoe UI,Arial" font-size="13" font-weight="900" fill="#0f172a">ln θ</text>';
-      s += '<text x="'+(G2_OX-8)+'" y="'+(G2_OY+4)+'" text-anchor="end" font-family="Consolas" font-size="10.5" font-weight="800" fill="#334155">0</text>';
-      s += '<text x="'+(G2_OX-8)+'" y="'+(G2_OY-G2_SY+4)+'" text-anchor="end" font-family="Consolas" font-size="10.5" font-weight="800" fill="#334155">+1</text>';
-      for (var lx = 1; lx <= 4; lx++) s += '<text x="'+(G2_OX+lx*G2_SX)+'" y="'+(G2_OY-7)+'" text-anchor="middle" font-family="Consolas" font-size="10.5" font-weight="800" fill="#334155">'+lx+'</text>';
-      for (var ly = 1; ly <= 7; ly++) s += '<text x="'+(G2_OX-8)+'" y="'+(G2_OY+ly*G2_SY+4)+'" text-anchor="end" font-family="Consolas" font-size="10.5" font-weight="800" fill="#334155">-'+ly+'</text>';
+      // Quadrant III Axes (-X along TOP going LEFT, -Y along RIGHT going DOWN)
+      s += '<line x1="34" y1="'+G2_OY+'" x2="'+G2_OX+'" y2="'+G2_OY+'" stroke="#1e293b" stroke-width="2.1"/>';
+      s += '<line x1="'+G2_OX+'" y1="'+G2_OY+'" x2="'+G2_OX+'" y2="'+(H-16)+'" stroke="#1e293b" stroke-width="2.1"/>';
+      s += '<text x="38" y="'+(G2_OY+18)+'" font-family="Segoe UI,Arial" font-size="12.5" font-weight="900" fill="#0f172a">← ln d (m)</text>';
+      s += '<text x="'+(G2_OX-8)+'" y="'+(H-22)+'" text-anchor="end" font-family="Segoe UI,Arial" font-size="12.5" font-weight="900" fill="#0f172a">ln θ (A) ↓</text>';
+      s += '<text x="'+(G2_OX+8)+'" y="'+(G2_OY-6)+'" font-family="Consolas" font-size="10.5" font-weight="800" fill="#334155">0</text>';
+      for (var lx = 2; lx <= 20; lx += 2) {
+        var xv = -(lx / 10);
+        s += '<text x="'+(G2_OX+xv*G2_SX).toFixed(1)+'" y="'+(G2_OY-8)+'" text-anchor="middle" font-family="Consolas" font-size="9.8" font-weight="800" fill="#334155">'+xv.toFixed(1)+'</text>';
+      }
+      for (var ly = 1; ly <= 10; ly++) {
+        s += '<text x="'+(G2_OX+8)+'" y="'+(G2_OY+ly*G2_SY+4)+'" font-family="Consolas" font-size="10.2" font-weight="800" fill="#334155">-'+ly+'</text>';
+      }
 
       if (hasLine && targets.length >= 2) {
-        // Least-Squares Best-Fit Line extended all the way to x = 0 (Y-axis intercept ln k!) & right grid edge
+        // Least-Squares Best-Fit Line in Quadrant III extended RIGHT to Y-axis (x = 0 -> ln k) & LEFT to grid edge!
         var n = targets.length, sx=0, sy=0, sxx2=0, sxy2=0;
         targets.forEach(function(p){ sx+=p.vx; sy+=p.vy; sxx2+=p.vx*p.vx; sxy2+=p.vx*p.vy; });
         var sl = (n*sxy2 - sx*sy) / (n*sxx2 - sx*sx || 1);
         var ic = (sy - sl*sx) / n;
-        var yBotLim = -((H - 20 - G2_OY) / G2_SY);
-        var xb = Math.min(4.05, (yBotLim - ic) / (sl || -2));
-        var pStart = p2ToPx(0, ic);         // exact Y-axis intercept at x = 0!
-        var pEnd   = p2ToPx(xb, sl*xb + ic);
-        s += '<line x1="'+pStart.x.toFixed(1)+'" y1="'+pStart.y.toFixed(1)+'" x2="'+pEnd.x.toFixed(1)+'" y2="'+pEnd.y.toFixed(1)+'" stroke="#b91c1c" stroke-width="2.8"/>';
-        // Y-intercept dot & clear ln k label on Y-axis
-        s += '<circle cx="'+pStart.x.toFixed(1)+'" cy="'+pStart.y.toFixed(1)+'" r="5.2" fill="#b91c1c" stroke="#fff" stroke-width="1.6"/>';
-        s += '<rect x="'+(pStart.x+8)+'" y="'+(pStart.y-11).toFixed(1)+'" width="128" height="20" rx="4" fill="rgba(255,252,240,.95)" stroke="#b91c1c" stroke-width="1.2"/>';
-        s += '<text x="'+(pStart.x+72)+'" y="'+(pStart.y+3).toFixed(1)+'" text-anchor="middle" font-family="Consolas" font-size="10.5" font-weight="900" fill="#991b1b">ln k = '+(ic>=0?'+':'')+ic.toFixed(2)+'</text>';
+        var xLeftLim = -((G2_OX - 36) / G2_SX); // ~ -2.05
+        var yLeft = sl * xLeftLim + ic;
+        var xL = xLeftLim;
+        if (yLeft > 0) { xL = -ic / (sl || -2); yLeft = 0; }
+        var pLeft  = p2ToPx(xL, yLeft);
+        var pRight = p2ToPx(0, ic);             // exact Y-axis intercept at x = 0 (ln k ≈ -8.65)!
+        s += '<line x1="'+pLeft.x.toFixed(1)+'" y1="'+pLeft.y.toFixed(1)+'" x2="'+pRight.x.toFixed(1)+'" y2="'+pRight.y.toFixed(1)+'" stroke="#b91c1c" stroke-width="2.8" stroke-linecap="round"/>';
+        // Y-intercept dot & clear ln k badge to the left of Y-axis
+        s += '<circle cx="'+pRight.x.toFixed(1)+'" cy="'+pRight.y.toFixed(1)+'" r="5.2" fill="#b91c1c" stroke="#fff" stroke-width="1.6"/>';
+        s += '<rect x="'+(pRight.x-136).toFixed(1)+'" y="'+(pRight.y-11).toFixed(1)+'" width="126" height="20" rx="4" fill="rgba(255,252,240,.95)" stroke="#b91c1c" stroke-width="1.2"/>';
+        s += '<text x="'+(pRight.x-73).toFixed(1)+'" y="'+(pRight.y+3).toFixed(1)+'" text-anchor="middle" font-family="Consolas" font-size="10.5" font-weight="900" fill="#991b1b">ln k = '+ic.toFixed(2)+'</text>';
         // Slope triangle
         var t0 = targets[0], tL = targets[targets.length - 1];
         s += '<polyline points="'+t0.x.toFixed(1)+','+t0.y.toFixed(1)+' '+t0.x.toFixed(1)+','+tL.y.toFixed(1)+' '+tL.x.toFixed(1)+','+tL.y.toFixed(1)+'" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4 3"/>';
@@ -44644,7 +44652,7 @@ body.bc-exam-active .bct-lab-tutor,body.bc-exam-active .bct-air,body.bc-exam-act
     }
 
     svg.innerHTML = s;
-    if ($('pdGraphTitle')) $('pdGraphTitle').textContent = isP1 ? '📈 Part 1 Graph: θ (mA) vs Intensity' : '📉 Part 2 Graph (4th Quadrant): ln θ vs ln d';
+    if ($('pdGraphTitle')) $('pdGraphTitle').textContent = isP1 ? '📈 Part 1 Graph: θ (mA) vs Intensity' : '📉 Part 2 Graph (3rd Quadrant): ln θ vs ln d';
     if ($('pdGraphProg')) $('pdGraphProg').textContent = 'Points: ' + Object.keys(plotted).length + ' / ' + targets.length;
     if ($('pdGPlotBtn')) $('pdGPlotBtn').className = mode === 'plot' ? 'mr-btn primary' : 'mr-btn';
     if ($('pdGDrawBtn')) $('pdGDrawBtn').className = mode === 'draw' ? 'mr-btn amber' : 'mr-btn';
